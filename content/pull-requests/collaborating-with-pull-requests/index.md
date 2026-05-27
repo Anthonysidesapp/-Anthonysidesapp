@@ -12,10 +12,7 @@ redirect_from:
 versions:
   fpt: '*'
   ghes: '*'
-  ghae: '*'
   ghec: '*'
-topics:
-  - Pull requests
 children:
   - /getting-started
   - /working-with-forks
