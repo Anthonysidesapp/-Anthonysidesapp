@@ -15,33 +15,12 @@ upcoming_changes:
     criticality: breaking
     owner: tambling
   - 
-    location: EnterpriseBillingInfo.availableSeats
-    description: '`availableSeats` será removido. Use EnterpriseBillingInfo.totalAvailableLicenses em vez disso.'
-    reason: '`availableSeats` serão substituídos por ''totalAvailableLicenses'' para fornecer mais clareza sobre o valor que está sendo devolvido'
-    date: '2020-01-01T00:00:00+00:00'
-    criticality: breaking
-    owner: BlakeWilliams
-  - 
-    location: EnterpriseBillingInfo.seats
-    description: '`seats` serão removidos. Use EnterpriseBillingInfo.totalLicenses em vez disso.'
-    reason: '`seats` serão substituídos por ''totalLicenses'' para fornecer mais clareza sobre o valor que está sendo devolvido'
-    date: '2020-01-01T00:00:00+00:00'
-    criticality: breaking
-    owner: BlakeWilliams
-  - 
     location: UnassignedEvent.user
     description: '`user` será removido. Use o campo `assignee`.'
     reason: Os responsáveis podem agora ser mannequines.
     date: '2020-01-01T00:00:00+00:00'
     criticality: breaking
     owner: tambling
-  - 
-    location: Query.sponsorsListing
-    description: '`sponsorsListing` será removido. `Sponsorable.sponsorsListing`.'
-    reason: '`Query.sponsorsListing` será removido.'
-    date: 'RegistryPackageDependency.dependencyType'
-    criticality: breaking
-    owner: antn
   - 
     location: Sponsorship.maintainer
     description: '`maintainer` será removido. Use `Sponsorship.sponsorable` em vez disso.'
@@ -57,13 +36,6 @@ upcoming_changes:
     criticality: breaking
     owner: BrentWheeldon
   - 
-    location: EnterpriseOwnerInfo.pendingCollaborators
-    description: '`pendingCollaborators` será removido. Use o campo `pendingCollaboratorInvitations` em vez disso.'
-    reason: Os convites de repositório agora podem ser associados a um email, não apenas a um convidado.
-    date: '2020-10-01T00:00:00+00:00'
-    criticality: breaking
-    owner: jdennes
-  - 
     location: Issue.timeline
     description: '`timeline` será removido. Use Issue.timelineItems em vez disso.'
     reason: '`timeline` será removido'
@@ -77,13 +49,6 @@ upcoming_changes:
     date: '2020-10-01T00:00:00+00:00'
     criticality: breaking
     owner: mikesea
-  - 
-    location: RepositoryInvitationOrderField.INVITEE_LOGIN
-    description: '`INVITEE_LOGIN` será removido.'
-    reason: '`INVITEE_LOGIN` não é mais um valor de campo válido. Convites de repositório agora podem ser associados a um email, não apenas a um convidado.'
-    date: '2020-10-01T00:00:00+00:00'
-    criticality: breaking
-    owner: jdennes
   - 
     location: Sponsorship.sponsor
     description: '`sponsor` será removido. Use `Sponsorship.sponsorEntity` em vez disso.'
@@ -106,16 +71,58 @@ upcoming_changes:
     criticality: breaking
     owner: BrentWheeldon
   - 
-    location: EnterprisePendingCollaboratorEdge.isUnlicensed
-    description: '`isUnlicensed` será removido.'
-    reason: Todos os colaboradores pendentes consomem uma licença
-    date: '2021-01-01T00:00:00+00:00'
-    criticality: breaking
-    owner: BrentWheeldon
-  - 
     location: MergeStateStatus.DRAFT
     description: 'O `DRAFT` será removido. Use PullRequest.isDraft.'
     reason: O status DRAFT será removido deste enum e o `isDraft` deverá ser usado
     date: '2021-01-01T00:00:00+00:00'
     criticality: breaking
     owner: nplasterer
+  - 
+    location: PackageType.DOCKER
+    description: '`DOCKER` será removido.'
+    reason: O DOCKER será removido deste enum, pois este tipo será transferido para ser usado apenas pela API REST dos pacotes.
+    date: '2021-06-21'
+    criticality: breaking
+    owner: reybard
+  - 
+    location: ReactionGroup.users
+    description: '`users` será removido. Use o campo `reactors`.'
+    reason: Os reatores agora podem ser mannequins, bots e organizações.
+    date: '2021-10-01T00:00:00+00:00'
+    criticality: breaking
+    owner: synthead
+  - 
+    location: Repository.defaultMergeQueue
+    description: 'O `defaultMergeQueue` será removido. Use `Repository.mergeQueue`.'
+    reason: '`defaultMergeQueue` será removido.'
+    date: '2022-04-01'
+    criticality: breaking
+    owner: colinshum
+  - 
+    location: AddPullRequestToMergeQueueInput.branch
+    description: '`branch` will be removed.'
+    reason: PRs are added to the merge queue for the base branch, the `branch` argument is now a no-op
+    date: '2022-07-01T00:00:00+00:00'
+    criticality: breaking
+    owner: jhunschejones
+  - 
+    location: Enterprise.userAccounts
+    description: '`userAccounts` will be removed. Use the `Enterprise.members` field instead.'
+    reason: The `Enterprise.userAccounts` field is being removed.
+    date: '2022-07-01T00:00:00+00:00'
+    criticality: breaking
+    owner: jdennes
+  - 
+    location: Query.sponsorables.dependencyEcosystem
+    description: '`dependencyEcosystem` será removido. Use o argumento do ecossistema.'
+    reason: O tipo está mudando de SecurityAdvisoryEcosystem para DependencyGraphEcosystem.
+    date: '2022-07-01T00:00:00+00:00'
+    criticality: breaking
+    owner: cheshire137
+  - 
+    location: UpdateProjectNextItemFieldInput.fieldWithSettingId
+    description: '`fieldWithSettingId` will be removed. Use `fieldConstraintId` instead'
+    reason: Renamed to fieldConstraintId to improve naming consistency.
+    date: '2022-10-01T00:00:00+00:00'
+    criticality: breaking
+    owner: memex

@@ -1,20 +1,30 @@
 ---
-title: '¿Puedo crear cuentas para personas en mi organización?'
-intro: 'Si bien puedes agregar usuarios a una organización que has creado, no puedes crear cuentas de usuario personales en nombre de otra persona.'
+title: ¿Puedo crear cuentas para personas en mi organización?
+intro: 'While you can add users to an organization you''ve created, you can''t create personal accounts on behalf of another person.'
 redirect_from:
-  - /articles/can-i-create-accounts-for-those-in-my-organization/
+  - /articles/can-i-create-accounts-for-those-in-my-organization
   - /articles/can-i-create-accounts-for-people-in-my-organization
   - /github/setting-up-and-managing-organizations-and-teams/can-i-create-accounts-for-people-in-my-organization
 versions:
-  free-pro-team: '*'
+  fpt: '*'
+  ghec: '*'
 topics:
-  - organizations
-  - equipos
+  - Organizations
+  - Teams
+shortTitle: Crear cuentas para las personas
 ---
 
-Dado que accedes a una organización iniciando sesión mediante tu cuenta personal, cada uno de los miembros del equipo necesita una cuenta personal. Una vez que tienes los nombres de usuario de cada persona que deseas agregar a tu organización, puedes agregarlos a los equipos.
+## About personal accounts
 
-### Agregar usuarios a tu organización
+Because you access an organization by logging in to a personal account, each of your team members needs to create their own personal account. Después de que tengas nombres de usuario para cada una de las personas que quieras agregar a tu organización, podrás agregarlos a los equipos.
+
+{% ifversion fpt or ghec %}
+{% ifversion fpt %}Organizations that use {% data variables.product.prodname_ghe_cloud %}{% else %}You{% endif %} can use SAML single sign-on to centrally manage the access that personal accounts have to the organization's resources through an identity provider (IdP). Para obtener más información, consulta la sección "[Acerca de la administración de identidad y acceso con el inicio de sesión único de SAML](/organizations/managing-saml-single-sign-on-for-your-organization/about-identity-and-access-management-with-saml-single-sign-on){% ifversion fpt %}" en la documentación de {% data variables.product.prodname_ghe_cloud %}.{% else %}".{% endif %}
+
+También puedes considerar los {% data variables.product.prodname_emus %}. {% data reusables.enterprise-accounts.emu-short-summary %}
+{% endif %}
+
+## Agregar usuarios a tu organización
 
 1. Brinda a cada persona las instrucciones para [crear una cuenta personal](/articles/signing-up-for-a-new-github-account).
 2. Preguntar el nombre de usuario a cada persona a la que deseas dar membresía a la organización.

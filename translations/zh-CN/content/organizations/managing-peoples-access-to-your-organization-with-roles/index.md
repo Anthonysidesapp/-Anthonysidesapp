@@ -1,21 +1,26 @@
 ---
 title: 使用角色管理人们对您的组织的访问
-intro: '组织中的人员角色确定他们对您的组织、其设置和数据的访问权限。 您可以将人们设为组织的所有者、成员或帐单管理员，或者向他们授予团队维护员权限。'
+intro: 您可以通过为人员提供组织、仓库和团队角色来控制对组织设置和仓库的访问。
 redirect_from:
   - /articles/managing-people-s-access-to-your-organization-with-roles
   - /articles/managing-peoples-access-to-your-organization-with-roles
   - /github/setting-up-and-managing-organizations-and-teams/managing-peoples-access-to-your-organization-with-roles
 versions:
-  free-pro-team: '*'
-  enterprise-server: '*'
-  github-ae: '*'
+  fpt: '*'
+  ghes: '*'
+  ghae: '*'
+  ghec: '*'
 topics:
-  - 组织
-  - 团队
+  - Organizations
+  - Teams
+children:
+  - /roles-in-an-organization
+  - /maintaining-ownership-continuity-for-your-organization
+  - /managing-custom-repository-roles-for-an-organization
+  - /adding-a-billing-manager-to-your-organization
+  - /removing-a-billing-manager-from-your-organization
+  - /managing-security-managers-in-your-organization
+  - /managing-moderators-in-your-organization
+shortTitle: 使用角色管理访问
 ---
 
-{% link_in_list /permission-levels-for-an-organization %}
-{% link_in_list /maintaining-ownership-continuity-for-your-organization %}
-{% link_in_list /giving-team-maintainer-permissions-to-an-organization-member %}
-{% link_in_list /adding-a-billing-manager-to-your-organization %}
-{% link_in_list /removing-a-billing-manager-from-your-organization %}
