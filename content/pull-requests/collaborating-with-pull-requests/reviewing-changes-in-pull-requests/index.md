@@ -9,10 +9,7 @@ intro: 'After a pull request has been opened, you can review and discuss the set
 versions:
   fpt: '*'
   ghes: '*'
-  ghae: '*'
   ghec: '*'
-topics:
-  - Pull requests
 children:
   - /about-pull-request-reviews
   - /reviewing-proposed-changes-in-a-pull-request

@@ -8,10 +8,7 @@ redirect_from:
 versions:
   fpt: '*'
   ghes: '*'
-  ghae: '*'
   ghec: '*'
-topics:
-  - Pull requests
 children:
   - /about-branches
   - /creating-and-deleting-branches-within-your-repository
