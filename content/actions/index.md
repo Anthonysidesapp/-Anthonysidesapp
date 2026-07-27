@@ -1,38 +1,10 @@
 ---
-title: GitHub Actions Documentation
-shortTitle: GitHub Actions
+title: '{% data variables.product.prodname_actions %} documentation'
+shortTitle: '{% data variables.product.prodname_actions %}'
 intro: 'Automate, customize, and execute your software development workflows right in your repository with {% data variables.product.prodname_actions %}. You can discover, create, and share actions to perform any job you''d like, including CI/CD, and combine actions in a completely customized workflow.'
 introLinks:
-  overview: /actions/learn-github-actions/understanding-github-actions
-  quickstart: /actions/quickstart
-featuredLinks:
-  guides:
-    - /actions/learn-github-actions
-    - /actions/guides/about-continuous-integration
-    - /actions/deployment/deploying-with-github-actions
-    - /actions/guides/about-packaging-with-github-actions
-    - /actions/monitoring-and-troubleshooting-workflows/about-monitoring-and-troubleshooting
-  guideCards:
-    - /actions/learn-github-actions/using-starter-workflows
-    - /actions/guides/publishing-nodejs-packages
-    - /actions/guides/building-and-testing-powershell
-  popular:
-    - /actions/learn-github-actions/workflow-syntax-for-github-actions
-    - /actions/learn-github-actions
-    - /actions/learn-github-actions/events-that-trigger-workflows
-    - /actions/learn-github-actions/contexts
-    - /actions/learn-github-actions/expressions
-    - /actions/learn-github-actions/environment-variables
-    - /actions/security-guides/encrypted-secrets
-  videos:
-    - title: 'Inside GitHub: How we use GitHub Actions – Brian Douglas'
-      href: 'https://www.youtube-nocookie.com/embed/MW0V5Q9WJu4'
-    - title: Advanced GitHub Actions – Jennifer Schelkopf
-      href: 'https://www.youtube-nocookie.com/embed/wWOH44Lscoc'
-    - title: GitHub Actions in action – Karan MV
-      href: 'https://www.youtube-nocookie.com/embed/4SWO0Pc76CU'
-  videosHeading: GitHub Universe 2021 videos
-product_video: 'https://www.youtube-nocookie.com/embed/cP0I9w2coGU'
+  overview: /actions/get-started/understand-github-actions
+  quickstart: /actions/get-started/quickstart
 redirect_from:
   - /articles/automating-your-workflow-with-github-actions
   - /articles/customizing-your-project-with-github-actions
@@ -40,30 +12,41 @@ redirect_from:
   - /actions/automating-your-workflow-with-github-actions
   - /categories/automating-your-workflow-with-github-actions
   - /marketplace/actions
-  - /actions/reference
-layout: product-landing
+layout: discovery-landing
+heroImage: /assets/images/banner-images/hero-3
+contentType: landing
+carousels:
+  recommended:
+    - /actions/get-started/quickstart
+    - /actions/get-started/understand-github-actions
+    - /actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners
+    - /actions/reference/workflows-and-actions/workflow-syntax
+    - /actions/reference/workflows-and-actions/events-that-trigger-workflows
+    - /actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations
+    - /actions/tutorials/migrate-to-github-actions
+    - /actions/how-tos/reuse-automations/reuse-workflows
+    - /actions/how-tos/administer/view-metrics
 versions:
   fpt: '*'
   ghes: '*'
-  ghae: '*'
   ghec: '*'
+includedCategories:
+  - Get started with GitHub Actions
+  - Migrate to GitHub Actions
+  - Write workflows
+  - Build and test code
+  - Deploy to environments
+  - Set up runners
+  - Use and manage runners
+  - Secure your workflows
+  - Reuse and share automations
+  - Manage and monitor workflow runs
+  - Administer GitHub Actions
 children:
-  - /quickstart
-  - /learn-github-actions
-  - /using-workflows
-  - /using-jobs
-  - /managing-workflow-runs
-  - /automating-builds-and-tests
-  - /deployment
-  - /using-containerized-services
-  - /publishing-packages
-  - /managing-issues-and-pull-requests
-  - /migrating-to-github-actions
-  - /monitoring-and-troubleshooting-workflows
-  - /using-github-hosted-runners
-  - /hosting-your-own-runners
-  - /security-guides
-  - /creating-actions
-  - /guides
+  - /get-started
+  - /concepts
+  - /how-tos
+  - /reference
+  - /tutorials
 ---
 
