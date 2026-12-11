@@ -1,14 +1,13 @@
-1. Choose the repository you want to clone from the list.
+1. From the list of repositories, click the repository you want to clone.
 
+   {% mac %}
 
-  {% mac %}
+   ![Screenshot of the "Clone a Repository" window on a Mac. The "octocat/Spoon-Knife" repository is highlighted with an orange outline.](/assets/images/help/desktop/mac-clone-repository-list.png)
 
-  ![Clone a repository list](/assets/images/help/desktop/clone-a-repository-list-mac.png)
-  
-  {% endmac %}
+   {% endmac %}
 
-  {% windows %}
+   {% windows %}
 
-  ![Clone a repository list](/assets/images/help/desktop/clone-a-repository-list-win.png)
+   ![Screenshot of the "Clone a repository" window on Windows. The "octocat/Spoon-Knife" repository is highlighted with an orange outline.](/assets/images/help/desktop/windows-clone-repository-list.png)
 
-  {% endwindows %}
+   {% endwindows %}

@@ -1,9 +1,9 @@
 name: OS Ready for review
 
-# **What it does**: Adds pull requests and issues in the docs repository to the docs-content review board when the "waiting for review" label is added
-# **Why we have it**: So that contributors in the OS repo can easily get reviews from the docs-content team, and so that writers can see when a PR is ready for review
-# **Who does it impact**: Writers working in the docs repository
+# Public issues and PRs labeled waiting for review go to the docs-content review board
+# when a docs team member labels them.
 on:
+  # pull_request_target lets forked PRs reach project-board triage.
   pull_request_target:
     types: [labeled]
   issues:
@@ -17,17 +17,26 @@ jobs:
     name: Request a review from the docs-content team
     if: github.event.label.name == 'waiting for review' && github.repository == 'github/docs'
     runs-on: ubuntu-latest
+    concurrency:
+      group: triage-label-${{ github.event.issue.number || github.event.pull_request.number }}
+      cancel-in-progress: false
+      queue: max
     steps:
+      - name: Check out repo content
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+
       - name: Check if this run was triggered by a member of the docs team
-        uses: actions/github-script@2b34a689ec86a68d8ab9478298f91d5401337b7d
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
         id: triggered-by-member
         with:
-          github-token: ${{secrets.DOCUBOT_READORG_REPO_WORKFLOW_SCOPES}}
+          github-token: ${{ secrets.DOCS_BOT_PAT_BASE }}
           result-encoding: string
           script: |
             const triggerer_login = context.payload.sender.login
+            // Numeric org and team IDs survive team renames; org github is 9919.
+            // Team technical-content is 325922.
             const teamMembers = await github.request(
-              `/orgs/github/teams/docs/members?per_page=100`
+              `/organizations/9919/team/325922/members?per_page=100`
             )
             const logins = teamMembers.data.map(member => member.login)
             if (logins.includes(triggerer_login)) {
@@ -43,25 +52,21 @@ jobs:
           echo Aborting. This workflow must be triggered by a member of the docs team.
           exit 1
 
-      - name: Check out repo content
-        uses: actions/checkout@dcd71f646680f2efd8db4afa5ad64fdcba30e748
-
-      - name: Setup Node
-        uses: actions/setup-node@1f8c6b94b26d0feae1e387ca63ccbdc44d27b561
-        with:
-          node-version: 16.14.x
-          cache: npm
-
-      - name: Install dependencies
-        run: npm install @octokit/graphql
+      - name: Set up Node and dependencies
+        uses: ./.github/actions/node-npm-setup
 
       - name: Run script
         run: |
-          node .github/actions-scripts/ready-for-docs-review.js
+          npm run ready-for-docs-review
         env:
-          TOKEN: ${{ secrets.DOCS_BOT_FR }}
+          TOKEN: ${{ secrets.DOCS_BOT_PAT_BASE }}
           PROJECT_NUMBER: 2936
           ORGANIZATION: 'github'
           ITEM_NODE_ID: ${{ github.event.pull_request.node_id || github.event.issue.node_id }}
           AUTHOR_LOGIN: ${{ github.event.pull_request.user.login || github.event.issue.user.login }}
           REPO: ${{ github.repository }}
+
+      - uses: ./.github/actions/slack-alert
+        if: ${{ failure() && github.event_name != 'pull_request_target' }}
+        with:
+          slack_token: ${{ secrets.SLACK_DOCS_BOT_TOKEN }}

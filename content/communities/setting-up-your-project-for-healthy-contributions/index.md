@@ -9,16 +9,14 @@ redirect_from:
 versions:
   fpt: '*'
   ghes: '*'
-  ghae: '*'
   ghec: '*'
-topics:
-  - Community
 children:
   - /about-community-management-and-moderation
   - /about-community-profiles-for-public-repositories
   - /accessing-a-projects-community-profile
   - /adding-a-code-of-conduct-to-your-project
   - /setting-guidelines-for-repository-contributors
+  - /adding-an-accessibility-page-to-your-repository
   - /adding-a-license-to-a-repository
   - /adding-support-resources-to-your-project
   - /creating-a-default-community-health-file

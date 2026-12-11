@@ -2,15 +2,15 @@
 title: GitHub Terms
 versions:
   fpt: '*'
-topics:
-  - Policy
-  - Legal
 children:
   - /github-terms-of-service
   - /github-corporate-terms-of-service
   - /github-terms-for-additional-products-and-features
+  - /github-partner-success-offering-terms
   - /github-community-guidelines
-  - /github-community-forum-code-of-conduct
+  - /github-community-code-of-conduct
+  - /github-pre-release-license-terms
+  - /github-dpa-previews
   - /github-sponsors-additional-terms
   - /github-registered-developer-agreement
   - /github-marketplace-terms-of-service
@@ -19,5 +19,7 @@ children:
   - /github-open-source-applications-terms-and-conditions
   - /github-event-terms
   - /github-event-code-of-conduct
+  - /github-educational-use-agreement
+  - /github-copilot-extension-developer-policy
+  - /github-secret-scanning-partner-program-agreement
 ---
-

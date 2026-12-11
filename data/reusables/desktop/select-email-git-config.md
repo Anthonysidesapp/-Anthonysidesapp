@@ -1,0 +1,1 @@
+1. Select or type the email address you want to use for your commits. If the "Email" dropdown menu is shown, you can select an address from your signed-in accounts, or select **Other** and type a different address.

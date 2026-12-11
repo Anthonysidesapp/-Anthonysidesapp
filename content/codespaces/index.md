@@ -1,60 +1,58 @@
 ---
-title: GitHub Codespaces Documentation
-shortTitle: GitHub Codespaces
-intro: 'Create a codespace to start developing in a secure, configurable, and dedicated development environment that works how and where you want it to.'
+title: '{% data variables.product.prodname_codespaces %} documentation'
+shortTitle: '{% data variables.product.prodname_codespaces %}'
+intro: >-
+  Create a codespace to start developing in a secure, configurable, and
+  dedicated development environment that works how and where you want it to.
 introLinks:
-  overview: /codespaces/overview
-  quickstart: /codespaces/getting-started/quickstart
-featuredLinks:
-  guides:
-    - /billing/managing-billing-for-github-codespaces/about-billing-for-codespaces
-    - /codespaces/managing-codespaces-for-your-organization/enabling-codespaces-for-your-organization
-    - /codespaces/setting-up-your-codespace/configuring-codespaces-for-your-project
-    - /codespaces/managing-codespaces-for-your-organization/managing-repository-access-for-your-organizations-codespaces
-    - /codespaces/developing-in-codespaces/codespaces-lifecycle
-  popular:
-    - /codespaces/getting-started-with-codespaces/getting-started-with-your-nodejs-project-in-codespaces
-    - /codespaces/getting-started-with-codespaces/getting-started-with-your-python-project-in-codespaces
-    - /codespaces/getting-started-with-codespaces/getting-started-with-your-java-project-in-codespaces
-    - /codespaces/getting-started-with-codespaces/getting-started-with-your-dotnet-project
-  videos:
-    - title: 'Inside GitHub: Moving GitHub''s Development to Codespaces – Cory Wilkerson'
-      href: 'https://www.youtube-nocookie.com/embed/Lj_RpjEuESE'
-    - title: 'Making Codespaces Work for You – Allison Weins, Bailey Brooks'
-      href: 'https://www.youtube-nocookie.com/embed/X9Z-rUixnzk'
-    - title: Coding in the cloud with GitHub Codespaces and VS Code – Damian Brady
-      href: 'https://www.youtube-nocookie.com/embed/xWr_yH_AGVs'
-  videosHeading: GitHub Universe 2021 videos
-  guideCards:
-    - /codespaces/getting-started/deep-dive
-    - /codespaces/developing-in-codespaces/creating-a-codespace
-    - /codespaces/developing-in-codespaces/using-codespaces-in-visual-studio-code
-    - /codespaces/setting-up-your-codespace/personalizing-codespaces-for-your-account
-  popularHeading: Set up your project
-product_video: 'https://www.youtube-nocookie.com/embed/_W9B7qc9lVc'
+  overview: /codespaces/about-codespaces/what-are-codespaces
+  quickstart: /codespaces/quickstart
+layout: discovery-landing
+includedCategories:
+  - Get started
+  - Create and manage codespaces
+  - Write code in a codespace
+  - Customize your codespace
+  - Set up dev containers for a project
+  - Speed up codespace creation with prebuilds
+  - Manage codespaces for your organization
+  - Troubleshoot codespaces
+carousels:
+  recommended:
+    - /codespaces/quickstart
+    - /codespaces/about-codespaces/what-are-codespaces
+    - /codespaces/about-codespaces/understanding-the-codespace-lifecycle
+    - /codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository
+    - /codespaces/developing-in-a-codespace/creating-a-codespace-from-a-template
+    - /codespaces/setting-up-your-project-for-codespaces/adding-a-dev-container-configuration/introduction-to-dev-containers
+    - /codespaces/developing-in-a-codespace/using-source-control-in-your-codespace
+    - /codespaces/managing-codespaces-for-your-organization/enabling-or-disabling-github-codespaces-for-your-organization
+    - /codespaces/reference/security-in-github-codespaces
 communityRedirect:
   name: Provide GitHub Feedback
-  href: 'https://github.com/github/feedback/discussions/categories/codespaces-feedback'
+  href: 'https://github.com/orgs/community/discussions/categories/codespaces'
 redirect_from:
   - /github/developing-online-with-github-codespaces
   - /github/developing-online-with-codespaces
-layout: product-landing
-examples_source: data/product-examples/codespaces/code-examples.yml
+  - >-
+    /codespaces/developing-in-a-codespace/using-github-codespaces-in-your-jetbrains-ide
+  - /codespaces/reference/using-the-github-codespaces-plugin-for-jetbrains
+  - /codespaces/guides
+  - /video-transcripts/transcript-codespaces-your-instant-dev-box-in-the-cloud
 versions:
   fpt: '*'
   ghec: '*'
 children:
-  - /overview
-  - /getting-started
-  - /developing-in-codespaces
-  - /setting-up-your-project-for-codespaces
+  - /quickstart
+  - /about-codespaces
+  - /developing-in-a-codespace
   - /customizing-your-codespace
+  - /setting-your-user-preferences
+  - /setting-up-your-project-for-codespaces
   - /prebuilding-your-codespaces
   - /managing-your-codespaces
   - /managing-codespaces-for-your-organization
-  - /codespaces-reference
+  - /reference
   - /troubleshooting
   - /the-githubdev-web-based-editor
-  - /guides
 ---
-

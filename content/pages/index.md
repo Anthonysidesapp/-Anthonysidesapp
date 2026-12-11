@@ -1,7 +1,16 @@
 ---
-title: GitHub Pages Documentation
-shortTitle: GitHub Pages
-intro: 'You can create a website directly from a repository on {% ifversion ghae %}{% data variables.product.product_name %}{% else %}{% data variables.product.product_location %}{% endif %}.'
+title: "{% data variables.product.prodname_pages %} documentation"
+shortTitle: "{% data variables.product.prodname_pages %}"
+intro: '{% data variables.product.prodname_pages %} turns any {% data variables.product.github %} repository into a live website—no separate hosting required.'
+introLinks:
+  quickstart: /pages/quickstart
+  overview: /pages/getting-started-with-github-pages/what-is-github-pages
+layout: discovery-landing
+includedCategories:
+  - Learn about GitHub Pages
+  - Set up a GitHub Pages site
+  - Managing a GitHub Pages site
+  - Troubleshoot a GitHub Pages site error
 redirect_from:
   - /categories/20/articles
   - /categories/95/articles
@@ -14,14 +23,10 @@ product: '{% data reusables.gated-features.pages %}'
 versions:
   fpt: '*'
   ghes: '*'
-  ghae: '*'
   ghec: '*'
-topics:
-  - Pages
 children:
   - /quickstart
   - /getting-started-with-github-pages
   - /setting-up-a-github-pages-site-with-jekyll
   - /configuring-a-custom-domain-for-your-github-pages-site
 ---
-
